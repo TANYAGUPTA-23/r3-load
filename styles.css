@@ -14,6 +14,7 @@ body {
 
 p {
     font-weight: 300;
+    line-height: 1.6em;
 }
 
 /* ================= R3 SECTIONS ================= */
@@ -37,16 +38,20 @@ p {
 }
 
 .r3-image {
-    flex: 0 0 40%;
+    width: 660px;
+    height: 660px;
+    flex: 0 0 660px;
 }
 
 .r3-image img {
     width: 100%;
-    display: block;
+    height: 100%;
+    object-fit: cover;
 }
 
+
 .r3-content {
-    flex: 0 0 48%;
+    flex: 0 0 51%;
 }
 
 .r3-label-wrapper {
@@ -74,22 +79,28 @@ p {
     font-size: 35px;
     text-transform: uppercase;
     margin-bottom: 10px;
+    font-weight: 600;
 }
 
 .r3-content p {
     font-size: 16px;
-    margin-bottom: 22px;
+}
+
+.r3-content .last-p{
+    margin-bottom: 10px;
 }
 
 .r3-btn {
+    display: inline-block; 
     margin-top: 20px;
-    padding: 8px 29px;
+    padding: 10.25px 29px;
     background: #960de9;
     color: #ffffff;
     text-decoration: none;
     font-weight: 600;
     transition: 0.3s;
 }
+
 
 .r3-btn:hover {
     background: #dfdfdf;
@@ -100,7 +111,7 @@ p {
 
 .recovery-section {
     position: relative;
-    padding: 138px 180px;
+    padding: 132px 180px;
     color: #ffffff;
     background-image:
         url("./images/img1.png");
@@ -126,8 +137,7 @@ p {
 
 /* header */
 .recovery-header {
-    max-width: 850px;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
 }
 
 .recovery-header h2 {
@@ -142,7 +152,6 @@ p {
 .recovery-header p {
     font-family: "Poppins", sans-serif;
     font-size: 16px;
-    color: #ffffff;
 }
 
 /* grid */
@@ -177,9 +186,8 @@ p {
 /* card text */
 .recovery-card p {
     font-family: "Poppins", sans-serif;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 300;
-    color: #ffffff;
     margin: 0;
 }
 
