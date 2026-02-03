@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #ffffff;
+}
+
+/* ================= R3 SECTIONS ================= */
+.r3-section {
+  background: #000000;
+  color: #ffffff;
+  padding: 50px 0;
+}
+
+.r3-wrapper {
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.r3-reverse {
+  flex-direction: row-reverse;
+}
+
+.r3-image {
+  flex: 0 0 40%;
+}
+
+.r3-image img {
+  width: 100%;
+  display: block;
+}
+
+.r3-content {
+  flex: 0 0 48%;
+}
+
+.r3-label-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.r3-subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #960de9;
+  text-transform: uppercase;
+}
+
+.r3-line {
+  height: 1px;
+  background: #bbb;
+  flex-grow: 1;
+  max-width: 200px;
+}
+
+.r3-content h2 {
+  font-size: 35px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.r3-content p {
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.r3-btn {
+  margin-top: 20px;
+  padding: 8px 29px;
+  background: #960de9;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.r3-btn:hover {
+  background: #dfdfdf;
+  color: #960de9;
+}
+
+/* ================= RECOVERY REPS ================= */
+
+.recovery-section {
+  position: relative;
+  padding: 100px 0;
+  color: #ffffff;
+  background-image:
+    url("./images/img1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.recovery-section-2 {
+  background-image:
+    url("./images/img2.png");
+}
+
+.recovery-section-3 {
+  background-image:
+    url("./images/img3.png");
+}
+
+/* container */
+.container {
+  margin: 0 auto;
+  padding: 0 20px;
+  padding-right: 50%;
+}
+
+/* header */
+.recovery-header {
+  max-width: 850px;
+  margin-bottom: 60px;
+}
+
+.recovery-header h2 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #960de9;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.recovery-header p {
+    font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* grid */
+.recovery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* cards */
+.recovery-card {
+  background: rgba(0, 0, 0, 0.4);;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 24px;
+  border-radius: 16px;
+}
+
+/* pill title */
+.card-title-pill {
+  display: inline-block;
+  border: 1px solid #960de9;
+  color: #960de9;
+  padding: 6px 20px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+/* card text */
+.recovery-card p {
+    font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  font-weight: 300;
+  color: #ffffff;
+  margin: 0;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 991px) {
+  .r3-wrapper,
+  .r3-reverse,
+  .recovery-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .r3-image,
+  .r3-content,
+  .recovery-image,
+  .recovery-content {
+    flex: 0 0 100%;
+  }
+
+  .r3-image,
+  .recovery-image {
+    margin-bottom: 40px;
+  }
+}
